@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeDocs — Обучающая платформа</title>
+  <!-- Подключаем стили из папки css -->
+ <link rel="stylesheet" href="evan.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">
+      <div class="logo-icon"></div>
+      <span>CodeDocs</span>
+    </div>
+    <nav class="nav">
+      <button class="nav-btn active" data-tab="courses">Курсы</button>
+      <button class="nav-btn" data-tab="quizzes">Тесты</button>
+      <button class="nav-btn" data-tab="progress">Прогресс</button>
+      <button class="nav-btn" data-tab="achievements">Достижения</button>
+      <button class="nav-btn" data-tab="profile">Профиль</button>
+    </nav>
+    <div class="topbar-right">
+      <div class="mini-progress" id="miniProgress">0%</div>
+      <button class="theme-toggle" id="themeToggle" title="Переключить тему">◐</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Поиск...">
+        <span class="kbd">⌘K</span>
+      </div>
+      <div id="courseTree"></div>
+    </aside>
+
+    <main class="content" id="mainContent">
+      <!-- Сюда JS подставляет уроки, тесты, прогресс и достижения -->
+    </main>
+
+    <aside class="toc">
+      <div class="toc-title">На этой странице</div>
+      <ul id="tocList"></ul>
+    </aside>
+  </div>
+
+  <!-- Подключаем скрипт из папки js -->
+  <script src="evan.js"></script>
+</body>
+</html>
